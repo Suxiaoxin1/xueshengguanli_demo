@@ -10,6 +10,13 @@ export default defineConfig({
     }
   },
   base: '/xueshengguanli_demo/',
+  css: {
+    preprocessorOptions: {
+      scss: {
+        api: 'modern-compiler'
+      }
+    }
+  },
   build: {
     outDir: 'dist',
     assetsDir: 'assets'
