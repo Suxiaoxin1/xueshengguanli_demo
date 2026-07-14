@@ -17,6 +17,10 @@
           <option value="admin">管理员</option>
         </select>
       </div>
+      <div class="login-tips">
+        <p>演示账号：任意账号</p>
+        <p>演示密码：任意密码</p>
+      </div>
       <button class="btn-primary" @click="onLogin">登 录</button>
       <div class="login-links">
         <span @click="$router.push('/register')">注册用户</span>
@@ -73,9 +77,23 @@ const onLogin = () => {
 }
 .login-links {
   text-align: center;
-  margin-top: 25px;
+  margin-top: 20px;
   color: rgba(255,255,255,0.8);
   font-size: 13px;
   span { cursor: pointer; margin: 0 8px; &:hover { color: #fff; } }
+}
+.login-tips {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 10px 12px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 8px;
+  border: 1px dashed rgba(255,255,255,0.4);
+  p {
+    color: #fff;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+  }
 }
 </style>
